@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", var(--font-plus-jakarta), sans-serif;
+  /* Custom konfigurasi lainnya bisa ditambahkan di sini */
+}
+.font-plus-jakarta {
+  font-family: var(--font-plus-jakarta) !important;
+}
